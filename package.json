@@ -63,8 +63,8 @@
     "cors": "^2.8.5",
     "discord.js": "^14.14.1",
     "drizzle-orm": "^0.45.2",
-    "ethers": "^6.16.0",
-    "express": "^4.21.2",
+    "ethers": "^6.17.0",
+    "express": "^4.22.3",
     "graphql": "^16.8.1",
     "graphql-http": "^1.22.1",
     "graphql-subscriptions": "^2.0.0",
@@ -87,10 +87,10 @@
     "react-native-screens": "^4.11.1",
     "recharts": "^3.6.0",
     "sanitize-html": "^2.13.0",
-    "sequelize": "^6.35.2",
+    "sequelize": "^6.37.8",
     "socket.io-client": "^4.8.3",
     "speakeasy": "^2.0.0",
-    "sqlite3": "^5.1.7",
+    "sqlite3": "^6.0.1",
     "stripe": "^14.25.0",
     "table": "^6.9.0"
   },
@@ -135,7 +135,7 @@
     "webpack": "^5.104.1",
     "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^5.2.2",
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   },
   "keywords": [
     "aetheron",
@@ -150,5 +150,9 @@
     "multichain"
   ],
   "author": "Aetheron Team",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "tar": "^8.0.0",
+    "ws": "^8.23.0"
+  }
 }
