@@ -135,7 +135,7 @@
     "webpack": "^5.104.1",
     "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^5.2.2",
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   },
   "keywords": [
     "aetheron",
@@ -150,5 +150,9 @@
     "multichain"
   ],
   "author": "Aetheron Team",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "tar": "^8.0.0",
+    "ws": "^8.23.0"
+  }
 }
